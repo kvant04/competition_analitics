@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+history.json
+.history.json.swp
+*.log
+.idea/
+.vscode/
+desktop_app/build/
+desktop_app/dist/
+desktop_app/*.spec
